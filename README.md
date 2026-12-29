@@ -56,7 +56,7 @@ medusa -h <IP_ALVO> -U wordlists/users.txt -P wordlists/passwords.txt -M web-for
 enum4linux -U <IP_ALVO>
 ```
 
-2. Password spraying (uma senha comum testada contra vários usuários para evitar bloqueios por tentativa):
+2. Password spraying :
 
 ```bash
 medusa -h <IP_ALVO> -U wordlists/users.txt -p "password" -M smbnt -t 2
@@ -66,7 +66,7 @@ medusa -h <IP_ALVO> -U wordlists/users.txt -p "password" -M smbnt -t 2
 
 ## Script auxiliar
 
-O script [`scripts/resumo_log.py`](scripts/resumo_log.py) pode ser usado para resumir saídas/logs de execução do laboratório.
+O script [`scripts/resumo_log.py`](scripts/resumo_log.py) .
 
 ## Recomendações de mitigação
 
